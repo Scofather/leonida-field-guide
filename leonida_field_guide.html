@@ -2,8 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LEONIDA FIELD GUIDE — GTA VI Campaign Navigator</title>
+  <meta name="description" content="Unofficial fan-made GTA VI campaign checklist: chapters, missables and point-of-no-return warnings. Progress saves in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Leonida Field Guide" />
+  <meta property="og:description" content="Unofficial fan-made GTA VI campaign checklist: chapters, missables and point-of-no-return warnings. Progress saves in your browser." />
+  <meta property="og:url" content="https://scofather.github.io/leonida-field-guide/" />
+  <!-- &#47; keeps build.py from inlining this URL as base64 -->
+  <meta property="og:image" content="https://scofather.github.io/leonida-field-guide/media&#47;ch3_vice_city.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232a0f2e'/><text x='32' y='44' font-size='34' text-anchor='middle'>🌴</text></svg>" />
   <style>
     :root {
       --bg-base: #090b14;
@@ -482,6 +491,8 @@
     }
 
     @media (max-width: 600px) {
+      .hero-content { padding-top: 44px; } /* keep the chapter label clear of the credit badge */
+
       .hero-video-thumb { width: 100%; }
     }
 
